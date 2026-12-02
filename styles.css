@@ -1,0 +1,139 @@
+/* Phong cách báo cáo khoa học nghiêm túc, hài hòa, chống tràn lề tuyệt đối */
+body {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: #1a1a1a;
+  background-color: #ffffff;
+}
+
+main.content {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* Tiêu đề học thuật rõ cấp bậc */
+h1.title {
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #000000;
+  letter-spacing: -0.01em;
+}
+
+p.subtitle {
+  font-size: 1.02rem;
+  color: #4a4a4a;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #000000;
+  border-bottom: 1px solid #d9d9d9;
+  padding-bottom: 0.35rem;
+  margin-top: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #111111;
+  margin-top: 1.5rem;
+}
+
+/* Thanh mục lục bên phải tách biệt rõ, không bị đè */
+#quarto-margin-sidebar {
+  border-left: 1px solid #ececec;
+  padding-left: 1rem;
+  font-size: 0.88rem;
+}
+
+#quarto-margin-sidebar .toc-actions,
+#TOC {
+  word-break: break-word;
+}
+
+/* Chống tràn tuyệt đối cho hình ảnh, bảng, công thức MathJax và khối code */
+main.content img,
+main.content svg,
+.cell-output-display img {
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cell-output-display,
+.cell-output-stdout {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+mjx-container[display="true"] {
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  overflow-y: hidden;
+  padding: 0.3rem 0;
+}
+
+div.sourceCode {
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  background-color: #fafafa;
+}
+
+pre.sourceCode {
+  font-size: 0.83rem;
+  line-height: 1.48;
+  margin: 0;
+}
+
+/* Bảng số liệu gọn gàng, chuẩn báo cáo khoa học */
+table.dataframe,
+main.content table {
+  width: 100%;
+  max-width: 100%;
+  font-size: 0.86rem;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  border-top: 1.5px solid #111111;
+  border-bottom: 1.5px solid #111111;
+}
+
+table.dataframe thead th,
+main.content table thead th {
+  background-color: #f5f5f5;
+  color: #000000;
+  font-weight: 600;
+  border-bottom: 1px solid #888888;
+  padding: 0.45rem 0.55rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+table.dataframe tbody td,
+main.content table tbody td {
+  padding: 0.4rem 0.55rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+table.dataframe tbody tr:hover,
+main.content table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Callout nghiêm túc, tiết chế màu */
+.callout {
+  border-radius: 3px;
+  margin: 1.2rem 0;
+}
+
+figure figcaption {
+  font-size: 0.88rem;
+  color: #333333;
+  margin-top: 0.5rem;
+}
