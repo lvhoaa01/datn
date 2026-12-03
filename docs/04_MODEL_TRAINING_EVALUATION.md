@@ -259,13 +259,13 @@ Mục 7 cho biết mô hình sai ở đâu. Mục này phân tích mô hình d�
 
 **Phần góp.** Với một cửa sổ $x$ (96 mốc nhân 12 cột với E1, 36 cột với E2) và một bước dự báo, phần góp $\phi_i(x)$ của ô $i$ (một cột tại một mốc) là lượng mg/L mà giá trị của ô đó đẩy dự báo lên hoặc kéo xuống so với dự báo cho các cửa sổ tham chiếu. Đồ án tính phần góp bằng expected gradients (Erion và cộng sự 2021), một mở rộng của tích phân gradient (Sundararajan và cộng sự 2017) thay một điểm tham chiếu bằng kỳ vọng trên nhiều cửa sổ tham chiếu. Thư viện Captum gọi cùng phương pháp này là GradientSHAP: khi giả định các đầu vào độc lập và mô hình gần tuyến tính giữa tham chiếu và cửa sổ, kết quả xấp xỉ giá trị SHAP (Lundberg và Lee 2017) (Captum, GradientShap):
 
-$$\phi_i(x) = \mathbb{E}_{x' \sim \mathcal{B},\ \alpha \sim U(0,1)}\left[\left(x_i - x'_i\right)\frac{\partial f\left(x' + \alpha\,(x - x')\right)}{\partial x_i}\right] \tag{3}$$
+$$\phi_i(x) = \mathbb{E}_{x' \sim \mathcal{B},\ \alpha \sim U(0,1)}\left[\left(x_i - x'_i\right)\frac{\partial f\left(x' + \alpha\thinspace (x - x')\right)}{\partial x_i}\right] \tag{3}$$
 
 trong đó $f$ là dự báo của mô hình ở bước đang xét, $\mathcal{B}$ là tập cửa sổ tham chiếu lấy từ train, và kỳ vọng được ước lượng bằng trung bình trên các cặp $(x', \alpha)$ lấy ngẫu nhiên. Phần góp thỏa tính đầy đủ (Erion và cộng sự 2021): tổng phần góp của mọi ô bằng hiệu giữa dự báo và dự báo trung bình trên tham chiếu, $\sum_i \phi_i(x) \approx f(x) - \mathbb{E}_{x'}\left[f(x')\right]$, nên các phần góp cộng được với nhau.
 
 **Theo nhóm.** Các cột được gộp thành nhóm: mỗi biến đo một nhóm, sáu cờ điền một nhóm, và 24 đặc trưng miền theo 10 nhóm ở [03_DOMAIN_FEATURES_ANALYSIS.md](03_DOMAIN_FEATURES_ANALYSIS.md) Bảng 2. Phần góp ròng của nhóm $g$ trong cửa sổ $x$ là tổng phần góp trên các cột của nhóm và trên 96 mốc, $\Phi_g(x) = \sum_{i \in g}\phi_i(x)$. Trên tập $\mathcal{X}$ các cửa sổ được giải thích:
 
-$$A_g = \frac{1}{\lvert\mathcal{X}\rvert}\sum_{x \in \mathcal{X}}\left\lvert \Phi_g(x) \right\rvert, \qquad S_g = 100\,\frac{A_g}{\sum_{g'} A_{g'}} \tag{4}$$
+$$A_g = \frac{1}{\lvert\mathcal{X}\rvert}\sum_{x \in \mathcal{X}}\left\lvert \Phi_g(x) \right\rvert, \qquad S_g = 100\thinspace \frac{A_g}{\sum_{g'} A_{g'}} \tag{4}$$
 
 $A_g$ (mg/L) là mức ảnh hưởng của nhóm: trung bình trên các cửa sổ, nhóm $g$ đẩy dự báo lệch khỏi dự báo tham chiếu bao nhiêu mg/L, không kể chiều. Lấy giá trị tuyệt đối vì một nhóm có thể đẩy dự báo lên ở cửa sổ này và kéo xuống ở cửa sổ khác. $S_g$ (%) là tỉ trọng ảnh hưởng: phần của nhóm $g$ trong tổng mức ảnh hưởng của mọi nhóm, nên tỉ trọng của các nhóm cộng lại bằng 100%. Tỉ trọng dùng để so các nhóm với nhau, không phải phần trăm của giá trị dự báo. Tổng mức ảnh hưởng thường lớn hơn độ lệch thật của dự báo, vì các nhóm có thể đẩy ngược chiều nhau trong cùng một cửa sổ.
 
@@ -273,7 +273,7 @@ Ví dụ, ở bước 6 giờ của E1, mức ảnh hưởng của nhóm DO là 
 
 **Theo giờ.** Phần góp của nhóm $g$ trong giờ $h$ trước thời điểm dự báo, $\Phi_{g,h}(x)$, là tổng phần góp trên các cột của nhóm và trên 4 mốc của giờ đó (giờ 1 gồm 4 mốc gần nhất, giờ 24 gồm 4 mốc xa nhất). Tỉ trọng của giờ $h$ là:
 
-$$A_{g,h} = \frac{1}{\lvert\mathcal{X}\rvert}\sum_{x \in \mathcal{X}}\left\lvert \Phi_{g,h}(x) \right\rvert, \qquad S_h = 100\,\frac{\sum_{g} A_{g,h}}{\sum_{g}\sum_{h'=1}^{24} A_{g,h'}} \tag{5}$$
+$$A_{g,h} = \frac{1}{\lvert\mathcal{X}\rvert}\sum_{x \in \mathcal{X}}\left\lvert \Phi_{g,h}(x) \right\rvert, \qquad S_h = 100\thinspace \frac{\sum_{g} A_{g,h}}{\sum_{g}\sum_{h'=1}^{24} A_{g,h'}} \tag{5}$$
 
 Tỉ trọng của 24 giờ cộng lại bằng 100%; tỉ trọng của một khoảng nhiều giờ là tổng tỉ trọng của các giờ trong khoảng. Vì giá trị tuyệt đối lấy riêng cho từng nhóm trong từng giờ, cộng các ô của một nhóm qua 24 giờ không cho lại $S_g$ của công thức (4): với E1 ở bước 6 giờ, các ô của nhóm DO cộng lại 49.2% (attr_by_lag.csv, tổng cột ti_trong_pct trên 24 dòng bo = E1, buoc = 24, nhom = do_mg_l), trong khi $S_g$ của DO là 59.4% (attr_by_group.csv).
 

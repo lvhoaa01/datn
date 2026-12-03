@@ -24,11 +24,11 @@ Mọi đặc trưng đều nhân quả: giá trị tại $t$ chỉ dùng số đ
 
 DO tại trạm có hai chế độ ([01_DATASET_ANALYSIS.md](01_DATASET_ANALYSIS.md) mục 3.3): mùa lạnh gần như phẳng, mùa nóng dao động gần 3 mg/L mỗi ngày và có lúc vượt xa mức bão hòa. Biến động này do ba quá trình chi phối, viết thành phương trình cân bằng oxy của Odum (1956):
 
-$$\frac{dDO}{dt} = GPP - ER + k\,D, \qquad D = C^{*} - DO \tag{1}$$
+$$\frac{dDO}{dt} = GPP - ER + k\thinspace D, \qquad D = C^{*} - DO \tag{1}$$
 
 - $GPP$ (tổng sản lượng sơ cấp): oxy do tảo và thực vật thủy sinh tạo ra khi quang hợp, chỉ có khi có ánh sáng.
 - $ER$ (hô hấp của hệ sinh thái): oxy bị tiêu thụ bởi hô hấp của sinh vật và quá trình phân hủy chất hữu cơ, cả ngày lẫn đêm.
-- $k\,D$ (trao đổi khí): khi nước thiếu oxy ($D$ dương), oxy từ không khí hòa vào nước; khi nước thừa oxy ($D$ âm, thường do quang hợp mạnh), oxy thoát ra không khí. Tốc độ tỉ lệ với $D$ qua hệ số $k$.
+- $k\thinspace D$ (trao đổi khí): khi nước thiếu oxy ($D$ dương), oxy từ không khí hòa vào nước; khi nước thừa oxy ($D$ âm, thường do quang hợp mạnh), oxy thoát ra không khí. Tốc độ tỉ lệ với $D$ qua hệ số $k$.
 
 Mô hình E1 chỉ thấy các biến đo nên phải tự suy ra các quá trình này. E2 đưa thẳng các thành phần của phương trình (1) vào đầu vào: mức bão hòa và thiếu hụt (trao đổi khí), ánh sáng, ước lượng quang hợp và hô hấp. Các nhóm còn lại mô tả kết quả của cân bằng trong 24 giờ qua (chu kỳ ngày đêm), tốc độ thay đổi hiện tại, bằng chứng gián tiếp về quang hợp (pH, chlorophyll), sự thay đổi khối nước (độ dẫn điện, thủy triều) và vị trí trong chu kỳ ngày, năm.
 
@@ -88,7 +88,7 @@ Hình 1 cho thấy các đặc trưng thay đổi theo giờ trong ngày ở ba 
 
 **Công thức.** Độ mặn $S$ tính từ độ dẫn điện (đã quy về 25 độ C) theo công thức rút gọn của Schemel (2001):
 
-$$R = \frac{SpC_t}{53087}, \qquad S = 0.0120 - 0.2174\,R^{1/2} + 25.3283\,R + 13.7714\,R^{3/2} - 6.4788\,R^{2} + 2.5842\,R^{5/2} \tag{2}$$
+$$R = \frac{SpC_t}{53087}, \qquad S = 0.0120 - 0.2174\thinspace R^{1/2} + 25.3283\thinspace R + 13.7714\thinspace R^{3/2} - 6.4788\thinspace R^{2} + 2.5842\thinspace R^{5/2} \tag{2}$$
 
 Với nhiệt độ tuyệt đối $T_K = T_t + 273.15$, DO bão hòa ở áp suất 1 atm là tích của DO bão hòa trong nước ngọt và hệ số hiệu chỉnh độ mặn (USGS 2011, phương trình 7 và 8), viết dưới dạng logarit:
 
@@ -96,7 +96,7 @@ $$\ln C^{*}_t = -139.34411 + \frac{1.575701 \times 10^{5}}{T_K} - \frac{6.642308
 
 Ba đặc trưng của nhóm:
 
-$$\text{do\_sat\_mgl} = C^{*}_t, \qquad \text{do\_sat\_pct} = 100\,\frac{DO_t}{C^{*}_t}, \qquad \text{do\_deficit} = D_t = C^{*}_t - DO_t \tag{4}$$
+$$\text{do\_sat\_mgl} = C^{*}_t, \qquad \text{do\_sat\_pct} = 100\thinspace \frac{DO_t}{C^{*}_t}, \qquad \text{do\_deficit} = D_t = C^{*}_t - DO_t \tag{4}$$
 
 **Ví dụ.** $R$ = 144 / 53087 = 0.002713, theo (2) $S$ = 0.0713. $T_K$ = 22.37 + 273.15 = 295.52, theo (3) $\ln C^{*}$ = 2.1608, nên $C^{*}$ = 8.678 mg/L. Khi đó do_sat_pct = 100 x 9.49 / 8.678 = 109.4% và do_deficit = 8.678 - 9.49 = -0.812 mg/L: nước thừa oxy, oxy đang thoát ra không khí.
 
@@ -114,15 +114,15 @@ $$\gamma = \frac{2\pi}{365}\left(N - 1 + \frac{h - 12}{24}\right) \tag{5}$$
 
 $$\delta = 0.006918 - 0.399912\cos\gamma + 0.070257\sin\gamma - 0.006758\cos 2\gamma + 0.000907\sin 2\gamma - 0.002697\cos 3\gamma + 0.00148\sin 3\gamma \tag{6}$$
 
-$$\mathrm{EoT} = 229.18\,\left(0.000075 + 0.001868\cos\gamma - 0.032077\sin\gamma - 0.014615\cos 2\gamma - 0.040849\sin 2\gamma\right) \tag{7}$$
+$$\mathrm{EoT} = 229.18\thinspace \left(0.000075 + 0.001868\cos\gamma - 0.032077\sin\gamma - 0.014615\cos 2\gamma - 0.040849\sin 2\gamma\right) \tag{7}$$
 
 Giờ mặt trời thật $\tau$ (phút) và góc giờ $\omega$ (độ) tại kinh độ $\lambda$ = -121.306 độ, với giờ PST bằng giờ UTC trừ 8:
 
-$$\tau = 60\,h + \mathrm{EoT} + 4\lambda + 480, \qquad \omega = \frac{\tau}{4} - 180 \tag{8}$$
+$$\tau = 60\thinspace h + \mathrm{EoT} + 4\lambda + 480, \qquad \omega = \frac{\tau}{4} - 180 \tag{8}$$
 
 Độ cao mặt trời $\alpha$ tại vĩ độ $\varphi$ = 37.786 độ và đặc trưng ánh sáng:
 
-$$\sin\alpha = \sin\varphi\,\sin\delta + \cos\varphi\,\cos\delta\,\cos\omega, \qquad I_t = \text{light} = \max(0,\ \sin\alpha) \tag{9}$$
+$$\sin\alpha = \sin\varphi\thinspace \sin\delta + \cos\varphi\thinspace \cos\delta\thinspace \cos\omega, \qquad I_t = \text{light} = \max(0,\ \sin\alpha) \tag{9}$$
 
 Hai chỗ khác với nguồn, cả hai đều rất nhỏ. Thứ nhất, NOAA dùng 366 thay cho 365 trong (5) ở năm nhuận; đồ án dùng 365 cho mọi năm, làm light lệch tối đa 0.004 trên 2019 đến 2025. Thứ hai, hằng số 0.000075 trong (7) giữ như NOAA, trong khi Spencer sau đó đính chính hằng số này là 0.0000075 (ghi chú của thư viện pvlib, hàm equation_of_time_spencer71); chênh lệch là 0.015 phút.
 
@@ -138,9 +138,9 @@ $$r_s = \frac{DO_s - DO_{s-1}}{\Delta t}, \qquad \bar{D}_s = \frac{D_s + D_{s-1}
 
 trong đó $r_s$ là tốc độ thay đổi DO (mg/L mỗi giờ) và $\bar{D}_s$ là thiếu hụt trung bình của bước.
 
-**Ước lượng k.** Trên các bước đêm, phương trình (1) thành $r = k\,\bar{D} - ER$. Lấy trung bình trên các bước của một đêm $n$ (đêm nối hai ngày mang nhãn ngày sau):
+**Ước lượng k.** Trên các bước đêm, phương trình (1) thành $r = k\thinspace \bar{D} - ER$. Lấy trung bình trên các bước của một đêm $n$ (đêm nối hai ngày mang nhãn ngày sau):
 
-$$\bar{r}_n = k\,\bar{D}_n - ER \tag{11}$$
+$$\bar{r}_n = k\thinspace \bar{D}_n - ER \tag{11}$$
 
 Một đêm chỉ được dùng khi có ít nhất 16 bước đêm, tức 4 giờ, để trung bình của đêm không dựa trên quá ít bước. Ở trạm, một đêm thiên văn dài 37 đến 58 bước; trên train, mọi đêm có số đo đều có từ 16 bước đêm trở lên (ít nhất 16, trung vị 47), nên ngưỡng này không loại đêm nào của train mà chỉ chặn những đêm bị khoảng trống cắt ngắn khi hệ thống chạy thật (artifacts/dataset/night_steps.csv; cột dem_thien_van_ngan_nhat, dem_thien_van_dai_nhat, buoc_min, buoc_trung_vi, so_dem_duoi_nguong).
 
@@ -163,21 +163,21 @@ Nguồn: artifacts/dataset/reaeration_k.csv (cột k, er, r; số đêm ở cộ
 
 **Hô hấp hiện tại, er_now.** Gọi $\mathcal{N}_t$ là tập các bước đêm nằm trong 24 giờ qua $\mathcal{W}_t$. Từ (11), hô hấp của đêm gần nhất là:
 
-$$ER_t = \text{er\_now} = \frac{1}{|\mathcal{N}_t|} \sum_{s \in \mathcal{N}_t} \left(k\,\bar{D}_s - r_s\right) \tag{12}$$
+$$ER_t = \text{er\_now} = \frac{1}{|\mathcal{N}_t|} \sum_{s \in \mathcal{N}_t} \left(k\thinspace \bar{D}_s - r_s\right) \tag{12}$$
 
 Khi 24 giờ qua có ít hơn 16 bước đêm, er_now giữ giá trị của mốc trước.
 
 **Quang hợp hiện tại, gpp_now.** Tích phân phương trình (1) trên 24 giờ qua, coi hô hấp không đổi trong ngày, cho tổng quang hợp của 24 giờ (mg/L):
 
-$$GPP^{24}_t = \left(DO_t - DO_{t-96}\right) - k \sum_{s \in \mathcal{W}_t} \bar{D}_s\,\Delta t + 24\,ER_t \tag{13}$$
+$$GPP^{24}_t = \left(DO_t - DO_{t-96}\right) - k \sum_{s \in \mathcal{W}_t} \bar{D}_s\thinspace \Delta t + 24\thinspace ER_t \tag{13}$$
 
 Số hạng đầu là thay đổi DO thực tế, số hạng giữa bỏ phần oxy do trao đổi khí, số hạng cuối cộng lại phần đã bị hô hấp tiêu thụ. Coi quang hợp tỉ lệ với ánh sáng, tổng quang hợp được phân bổ theo ánh sáng để có quang hợp tại mốc hiện tại:
 
-$$P_t = \text{gpp\_now} = \frac{GPP^{24}_t}{\sum_{s \in \mathcal{W}_t} I_s\,\Delta t}\; I_t \tag{14}$$
+$$P_t = \text{gpp\_now} = \frac{GPP^{24}_t}{\sum_{s \in \mathcal{W}_t} I_s\thinspace \Delta t}\  I_t \tag{14}$$
 
 Trong 24 giờ đầu chuỗi, gpp_now ghi 0.
 
-**Ví dụ.** Trong 24 giờ trước 2021-07-15 15:00 có 37 bước đêm, với $\bar{D}$ trung bình -0.364116 mg/L và $r$ trung bình -0.075676 mg/L mỗi giờ. Theo (12): er_now = 0.057569 x (-0.364116) + 0.075676 = 0.0547 mg/L mỗi giờ. Tổng $\bar{D}_s\,\Delta t$ trên 96 mốc là -9.078, tổng $I_s\,\Delta t$ là 8.598. Theo (13): $GPP^{24}$ = (9.49 - 9.36) + 0.057569 x 9.078 + 24 x 0.0547 = 1.966 mg/L. Theo (14): gpp_now = 1.966 / 8.598 x 0.770 = 0.176 mg/L mỗi giờ.
+**Ví dụ.** Trong 24 giờ trước 2021-07-15 15:00 có 37 bước đêm, với $\bar{D}$ trung bình -0.364116 mg/L và $r$ trung bình -0.075676 mg/L mỗi giờ. Theo (12): er_now = 0.057569 x (-0.364116) + 0.075676 = 0.0547 mg/L mỗi giờ. Tổng $\bar{D}_s\thinspace \Delta t$ trên 96 mốc là -9.078, tổng $I_s\thinspace \Delta t$ là 8.598. Theo (13): $GPP^{24}$ = (9.49 - 9.36) + 0.057569 x 9.078 + 24 x 0.0547 = 1.966 mg/L. Theo (14): gpp_now = 1.966 / 8.598 x 0.770 = 0.176 mg/L mỗi giờ.
 
 **Độ ổn định và độ nhạy của k.** Hệ số trao đổi khí của một dòng sông phụ thuộc tốc độ dòng chảy và độ sâu (O'Connor và Dobbins 1958). Hai đại lượng này thay đổi theo lưu lượng sông, nên $k$ thực tế thay đổi theo thời gian (dataset không có số liệu lưu lượng). Ước lượng riêng từng giai đoạn của train cho thấy điều đó (Bảng 5, 6). Mỗi cách chia gồm các nhóm tương đương nhau: theo năm chỉ xét các năm có đủ 12 tháng trong train (2019 đến 2023; năm 2024 chỉ có tháng 1 đến 5 nên không ước lượng riêng), theo giai đoạn mùa xét đủ bốn giai đoạn (mọi đêm train, kể cả năm 2024).
 
@@ -270,7 +270,7 @@ $$\text{spc\_change\_24h} = SpC_t - SpC_{t-96} \tag{20}$$
 
 **Công thức.** Với $H_t$ là số giờ từ 2019-01-01 00:00 PST đến mốc $t$:
 
-$$\theta_t = \frac{2\pi\,H_t}{12.4206}, \qquad \text{m2\_sin} = \sin\theta_t, \qquad \text{m2\_cos} = \cos\theta_t \tag{21}$$
+$$\theta_t = \frac{2\pi\thinspace H_t}{12.4206}, \qquad \text{m2\_sin} = \sin\theta_t, \qquad \text{m2\_cos} = \cos\theta_t \tag{21}$$
 
 Gốc thời gian 2019-01-01 00:00 là tùy ý: đổi gốc chỉ cộng một hằng số vào $\theta_t$, tức xoay cặp (m2_sin, m2_cos) một góc cố định, nên thông tin về pha không đổi.
 
