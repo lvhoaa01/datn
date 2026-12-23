@@ -1,0 +1,16 @@
+{
+ "vocab_size": 16759,
+ "specials": 5,
+ "syllables": 10279,
+ "bare_extra": 654,
+ "punct_symbols": 345,
+ "emojis": 1727,
+ "bpe_tokens": 3999,
+ "bpe_alphabet": 433,
+ "bpe_bare_extra": 37,
+ "units_counted": {
+  "curated": 50979258,
+  "curated_shards": 10,
+  "voz": 20000041
+ }
+}

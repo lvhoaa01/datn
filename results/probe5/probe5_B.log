@@ -1,0 +1,23 @@
+/usr/local/lib/python3.13/dist-packages/jax/_src/cloud_tpu_init.py:90: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+mlm_bert_s1 encoder vsfc: main=0.6958 acc=0.8629 C=0.1 feat=20.6s fit=4.4s
+mlm_bert_s1 encoder vinli: main=0.5560 acc=0.5560 C=0.01 feat=0.9s fit=5.7s
+mlm_bert_s1 encoder phoner: main=0.7325 acc=0.9389 C=0.01 feat=0.4s fit=29.3s
+main_jepa_s1 encoder vsfc: main=0.5589 acc=0.7732 C=10.0 feat=0.2s fit=3.6s
+main_jepa_s1 encoder vinli: main=0.4786 acc=0.4786 C=0.01 feat=0.9s fit=7.3s
+main_jepa_s1 encoder phoner: main=0.3913 acc=0.8275 C=1000.0 feat=0.4s fit=67.6s
+jepa_warmup4000_s1 encoder vsfc: main=0.5963 acc=0.7757 C=10.0 feat=0.2s fit=4.6s
+jepa_warmup4000_s1 encoder vinli: main=0.4752 acc=0.4752 C=0.01 feat=0.9s fit=5.8s
+jepa_warmup4000_s1 encoder phoner: main=0.3606 acc=0.8192 C=10.0 feat=0.4s fit=30.8s
+jepa_target_avg4_s1 encoder vsfc: main=0.6016 acc=0.7751 C=10.0 feat=0.2s fit=4.9s
+jepa_target_avg4_s1 encoder vinli: main=0.4762 acc=0.4762 C=0.1 feat=0.9s fit=6.9s
+jepa_target_avg4_s1 encoder phoner: main=0.3774 acc=0.8259 C=1000.0 feat=0.4s fit=66.5s
+jepa_target_instnorm_s1 encoder vsfc: main=0.6605 acc=0.8105 C=1.0 feat=0.2s fit=2.1s
+jepa_target_instnorm_s1 encoder vinli: main=0.4852 acc=0.4852 C=0.01 feat=0.9s fit=3.4s
+jepa_target_instnorm_s1 encoder phoner: main=0.5879 acc=0.8971 C=1.0 feat=0.4s fit=32.8s
+jepa_all3_s1 encoder vsfc: main=0.6595 acc=0.8212 C=1.0 feat=0.2s fit=1.0s
+jepa_all3_s1 encoder vinli: main=0.5098 acc=0.5098 C=0.01 feat=0.9s fit=2.5s
+jepa_all3_s1 encoder phoner: main=0.7076 acc=0.9276 C=0.1 feat=0.4s fit=28.6s
+data2vec_s1 encoder vsfc: main=0.6465 acc=0.8042 C=0.1 feat=0.2s fit=0.8s
+data2vec_s1 encoder vinli: main=0.4892 acc=0.4892 C=0.01 feat=0.9s fit=1.8s
+data2vec_s1 encoder phoner: main=0.5991 acc=0.8930 C=0.1 feat=0.4s fit=18.2s

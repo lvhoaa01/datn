@@ -1,0 +1,82 @@
+[
+ {
+  "name": "hybrid_data2vec bằng mlm cộng regression head 262,912 tham số",
+  "ok": true,
+  "detail": "{'mlm': 7533943, 'data2vec': 7713792, 'hybrid_data2vec': 7796855}"
+ },
+ {
+  "name": "encoder khởi tạo y như cấu hình mlm; target encoder là bản sao",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec không có predictor Transformer và không có LM head",
+  "ok": true,
+  "detail": "['enc', 'reg']"
+ },
+ {
+  "name": "che đúng các vị trí của cấu hình mlm (19 trên 128)",
+  "ok": true,
+  "detail": "(8, 19)"
+ },
+ {
+  "name": "target khớp cách tính tay (trung bình layer norm của đầu ra FFN trước residual, câu không che)",
+  "ok": true,
+  "detail": "5.4e-07"
+ },
+ {
+  "name": "dự đoán khớp cách tính tay (Linear, GELU, Linear)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "phần MLM của hybrid_data2vec bằng đúng loss của cấu hình mlm",
+  "ok": true,
+  "detail": "9.707799"
+ },
+ {
+  "name": "loss tổng = loss MLM + lam x trung bình bình phương sai khác",
+  "ok": true,
+  "detail": "10.2316 = 9.7078 + 0.5238"
+ },
+ {
+  "name": "target encoder không nhận gradient",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec: encoder và regression head đều nhận gradient",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec: loss giảm trong 60 step",
+  "ok": true,
+  "detail": "0.370 xuống 0.143"
+ },
+ {
+  "name": "data2vec: đánh giá có đủ số đo",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec: resume ở step 30 cho kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid_data2vec: loss giảm trong 60 step",
+  "ok": true,
+  "detail": "9.931 xuống 7.697"
+ },
+ {
+  "name": "hybrid_data2vec: đánh giá có đủ số đo",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid_data2vec: resume ở step 30 cho kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ }
+]

@@ -1,0 +1,32 @@
+/usr/local/lib/python3.13/dist-packages/jax/_src/cloud_tpu_init.py:90: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+mlm57k_bert_s1 encoder vsfc: main=0.6928 acc=0.8509 C=0.1 feat=20.0s fit=4.3s
+mlm57k_bert_s1 encoder vinli: main=0.5507 acc=0.5507 C=0.01 feat=0.9s fit=5.7s
+mlm57k_bert_s1 encoder phoner: main=0.7326 acc=0.9400 C=1.0 feat=0.4s fit=27.2s
+mlm57k_bert_s2 encoder vsfc: main=0.7065 acc=0.8579 C=0.01 feat=0.2s fit=0.5s
+mlm57k_bert_s2 encoder vinli: main=0.5563 acc=0.5563 C=0.01 feat=0.9s fit=1.8s
+mlm57k_bert_s2 encoder phoner: main=0.7367 acc=0.9384 C=0.01 feat=0.4s fit=14.8s
+hybrid_bert_s1 encoder vsfc: main=0.7045 acc=0.8705 C=0.01 feat=0.2s fit=0.6s
+hybrid_bert_s1 encoder vinli: main=0.5563 acc=0.5563 C=0.01 feat=0.9s fit=1.8s
+hybrid_bert_s1 encoder phoner: main=0.7605 acc=0.9461 C=0.1 feat=0.4s fit=26.1s
+hybrid_bert_s1 target_encoder vsfc: main=0.7140 acc=0.8730 C=0.01 feat=0.2s fit=0.6s
+hybrid_bert_s1 target_encoder vinli: main=0.5577 acc=0.5577 C=0.01 feat=0.9s fit=2.0s
+hybrid_bert_s1 target_encoder phoner: main=0.7595 acc=0.9434 C=0.01 feat=0.4s fit=14.7s
+hybrid_bert_s2 encoder vsfc: main=0.6998 acc=0.8648 C=0.01 feat=0.2s fit=0.6s
+hybrid_bert_s2 encoder vinli: main=0.5607 acc=0.5607 C=0.01 feat=0.9s fit=2.3s
+hybrid_bert_s2 encoder phoner: main=0.7600 acc=0.9468 C=0.1 feat=0.4s fit=25.7s
+hybrid_bert_s2 target_encoder vsfc: main=0.7010 acc=0.8604 C=0.01 feat=0.2s fit=0.6s
+hybrid_bert_s2 target_encoder vinli: main=0.5580 acc=0.5580 C=0.01 feat=0.9s fit=1.9s
+hybrid_bert_s2 target_encoder phoner: main=0.7592 acc=0.9447 C=0.01 feat=0.4s fit=25.1s
+hybrid_bert_avg4_s1 encoder vsfc: main=0.7334 acc=0.8781 C=0.1 feat=0.2s fit=0.5s
+hybrid_bert_avg4_s1 encoder vinli: main=0.5653 acc=0.5653 C=0.01 feat=0.9s fit=1.8s
+hybrid_bert_avg4_s1 encoder phoner: main=0.7392 acc=0.9420 C=0.01 feat=0.4s fit=26.9s
+hybrid_bert_avg4_s1 target_encoder vsfc: main=0.7325 acc=0.8768 C=0.1 feat=0.2s fit=0.6s
+hybrid_bert_avg4_s1 target_encoder vinli: main=0.5696 acc=0.5696 C=0.01 feat=0.9s fit=2.0s
+hybrid_bert_avg4_s1 target_encoder phoner: main=0.7432 acc=0.9443 C=0.1 feat=0.4s fit=27.0s
+hybrid_bert_avg4_s2 encoder vsfc: main=0.7187 acc=0.8711 C=0.1 feat=0.2s fit=0.6s
+hybrid_bert_avg4_s2 encoder vinli: main=0.5633 acc=0.5633 C=0.01 feat=0.9s fit=2.3s
+hybrid_bert_avg4_s2 encoder phoner: main=0.7603 acc=0.9469 C=0.1 feat=0.4s fit=15.1s
+hybrid_bert_avg4_s2 target_encoder vsfc: main=0.7195 acc=0.8724 C=10.0 feat=0.2s fit=0.6s
+hybrid_bert_avg4_s2 target_encoder vinli: main=0.5590 acc=0.5590 C=0.01 feat=0.9s fit=1.9s
+hybrid_bert_avg4_s2 target_encoder phoner: main=0.7613 acc=0.9475 C=0.1 feat=0.4s fit=27.2s

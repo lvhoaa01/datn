@@ -1,0 +1,77 @@
+[
+ {
+  "name": "mặc định (1 layer, layer norm) cho đúng target I-JEPA cũ từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "run_blocks gom đầu ra từng khối mà không đổi kết quả cuối",
+  "ok": true,
+  "detail": "(4, 8, 128, 32)"
+ },
+ {
+  "name": "trung bình 2 layer cuối, layer norm, khớp tính tay",
+  "ok": true,
+  "detail": "sai khác lớn nhất 0.00e+00"
+ },
+ {
+  "name": "trung bình 4 layer cuối, layer norm, khớp tính tay",
+  "ok": true,
+  "detail": "sai khác lớn nhất 0.00e+00"
+ },
+ {
+  "name": "trung bình 2 layer cuối, instance norm, khớp tính tay",
+  "ok": true,
+  "detail": "sai khác lớn nhất 0.00e+00"
+ },
+ {
+  "name": "trung bình 4 layer cuối, instance norm, khớp tính tay",
+  "ok": true,
+  "detail": "sai khác lớn nhất 0.00e+00"
+ },
+ {
+  "name": "instance norm: mỗi chiều có trung bình 0, độ lệch chuẩn 1 trên các token của câu",
+  "ok": true,
+  "detail": "trung bình lớn nhất 4.4e-07, độ lệch chuẩn từ 0.9999 đến 1.0000"
+ },
+ {
+  "name": "layer norm cũ: mỗi token có trung bình 0, độ lệch chuẩn 1 trên các chiều (khác instance norm)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "instance norm ví dụ số: 0.50, 0.51, 0.49, 0.50 thành 0, 1.41, -1.41, 0 (eps = 0) và 0, 1.29, -1.29, 0 (eps 1e-5)",
+  "ok": true,
+  "detail": "eps 0: [0.0, 1.414199948310852, -1.414199948310852, 0.0], eps 1e-5: [0.0, 1.2910000085830688, -1.2910000085830688, 0.0]"
+ },
+ {
+  "name": "trung bình 4 layer: gradient theo target encoder bằng 0, encoder và predictor có gradient",
+  "ok": true,
+  "detail": "target 0.0, encoder 4.91e-02, predictor 3.80e-01"
+ },
+ {
+  "name": "instance norm: gradient theo target encoder bằng 0, encoder và predictor có gradient",
+  "ok": true,
+  "detail": "target 0.0, encoder 1.12e-02, predictor 5.81e-02"
+ },
+ {
+  "name": "avg4: loss hữu hạn và giảm trong 60 step",
+  "ok": true,
+  "detail": "0.795 xuống 0.291; erank_target 21.32"
+ },
+ {
+  "name": "avg4: chạy lại và resume ở step 30 đúng từng bit (cả target encoder)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "inorm: loss hữu hạn và giảm trong 60 step",
+  "ok": true,
+  "detail": "1.000 xuống 0.996; erank_target 21.20"
+ },
+ {
+  "name": "inorm: chạy lại và resume ở step 30 đúng từng bit (cả target encoder)",
+  "ok": true,
+  "detail": ""
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "name": "mlm: head kiểu BERT thêm đúng 83,063 tham số",
+  "ok": true,
+  "detail": "83,063"
+ },
+ {
+  "name": "hybrid: head kiểu BERT thêm đúng 83,063 tham số",
+  "ok": true,
+  "detail": "83,063"
+ },
+ {
+  "name": "encoder và predictor khởi tạo y như cũ khi thêm head",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "JEPA không có LM head dù đặt mlm_head = bert",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "weight decay cho ma trận của head, không cho bias và LayerNorm",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "mặc định (tied) cho đúng loss MLM cũ",
+  "ok": true,
+  "detail": "9.679864 và 9.679864"
+ },
+ {
+  "name": "head kiểu BERT: loss khớp cách tính tay (Linear, GELU, LayerNorm, embedding dùng chung, bias)",
+  "ok": true,
+  "detail": "9.725401 và 9.725401"
+ },
+ {
+  "name": "mọi tham số của head đều nhận gradient",
+  "ok": true,
+  "detail": "{'b': '1.2e-02', 'bias': '3.9e-02', 'ln_b': '4.2e-03', 'ln_g': '7.3e-03', 'w': '2.8e-02'}"
+ },
+ {
+  "name": "mlm, head kiểu BERT: loss giảm trong 60 step",
+  "ok": true,
+  "detail": "9.549 xuống 7.525"
+ },
+ {
+  "name": "mlm, head kiểu BERT: chạy lại và resume đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid, head kiểu BERT: loss giảm trong 60 step",
+  "ok": true,
+  "detail": "10.433 xuống 7.828"
+ },
+ {
+  "name": "hybrid, head kiểu BERT: chạy lại và resume đúng từng bit",
+  "ok": true,
+  "detail": ""
+ }
+]

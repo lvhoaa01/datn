@@ -1,0 +1,7 @@
+[
+ {
+  "name": "sau 400 step, nhóm cả batch giữ khác biệt giữa các token trong câu hơn hẳn nhóm theo vị trí",
+  "ok": true,
+  "detail": "{'position': 0.509, 'batch': 0.987}"
+ }
+]

@@ -1,0 +1,40 @@
+/usr/local/lib/python3.13/dist-packages/jax/_src/cloud_tpu_init.py:90: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+dữ liệu: 155,521,621 token train, 0.1 s
+jepa_target_avg4_s2: config jepa, thiết bị tpu, kiểu bfloat16, tham số encoder 7,450,880, tham số được train 7,913,728
+step=500 loss=0.1682 loss_mlm=0 loss_jepa=0.1682 grad_norm=0.5338 lr=0.0002438 momentum=0.9961 ms_per_step=20.67
+step=1000 loss=0.04462 loss_mlm=0 loss_jepa=0.04462 grad_norm=0.7433 lr=0.000475 momentum=0.9962 ms_per_step=20.67
+step=1500 loss=0.06828 loss_mlm=0 loss_jepa=0.06828 grad_norm=0.9522 lr=0.0006938 momentum=0.9963 ms_per_step=20.68
+step=2000 loss=0.09039 loss_mlm=0 loss_jepa=0.09039 grad_norm=0.9812 lr=0.0009001 momentum=0.9964 ms_per_step=20.68 val_jepa_news=0.1074 val_jepa_forum=0.09152 val_jepa_wiki=0.09184 val_jepa_mean=0.09692 erank_enc_sent=6.947 cos_enc_sent=0.08697 erank_enc_tok=7.264 erank_pred=6.085 erank_target=6.628 erank_target_enc_sent=6.375 cos_target_enc_sent=0.09539 eval_seconds=20.7
+step=2500 loss=0.08911 loss_mlm=0 loss_jepa=0.08911 grad_norm=0.814 lr=0.0008751 momentum=0.9965 ms_per_step=20.71
+step=3000 loss=0.08001 loss_mlm=0 loss_jepa=0.08001 grad_norm=0.6659 lr=0.0008501 momentum=0.9966 ms_per_step=20.68
+step=3500 loss=0.07555 loss_mlm=0 loss_jepa=0.07555 grad_norm=0.6055 lr=0.0008251 momentum=0.9967 ms_per_step=20.67
+step=4000 loss=0.07241 loss_mlm=0 loss_jepa=0.07241 grad_norm=0.4937 lr=0.0008001 momentum=0.9968 ms_per_step=20.68 val_jepa_news=0.06228 val_jepa_forum=0.0918 val_jepa_wiki=0.0573 val_jepa_mean=0.07046 erank_enc_sent=7.663 cos_enc_sent=0.1561 erank_enc_tok=8.031 erank_pred=7.74 erank_target=7.971 erank_target_enc_sent=7.589 cos_target_enc_sent=0.1451 eval_seconds=0.8
+step=4500 loss=0.06812 loss_mlm=0 loss_jepa=0.06812 grad_norm=0.4193 lr=0.0007751 momentum=0.9969 ms_per_step=20.69
+step=5000 loss=0.06556 loss_mlm=0 loss_jepa=0.06556 grad_norm=0.3849 lr=0.0007501 momentum=0.997 ms_per_step=20.68
+step=5500 loss=0.06161 loss_mlm=0 loss_jepa=0.06161 grad_norm=0.3253 lr=0.000725 momentum=0.9971 ms_per_step=20.67
+step=6000 loss=0.0596 loss_mlm=0 loss_jepa=0.0596 grad_norm=0.3175 lr=0.0007001 momentum=0.9972 ms_per_step=20.67 val_jepa_news=0.05079 val_jepa_forum=0.07849 val_jepa_wiki=0.0482 val_jepa_mean=0.05916 erank_enc_sent=7.93 cos_enc_sent=0.2196 erank_enc_tok=8.477 erank_pred=8.216 erank_target=8.487 erank_target_enc_sent=7.86 cos_target_enc_sent=0.2135 eval_seconds=0.8
+step=6500 loss=0.05762 loss_mlm=0 loss_jepa=0.05762 grad_norm=0.2882 lr=0.0006751 momentum=0.9973 ms_per_step=20.69
+step=7000 loss=0.05548 loss_mlm=0 loss_jepa=0.05548 grad_norm=0.2593 lr=0.0006501 momentum=0.9974 ms_per_step=20.68
+step=7500 loss=0.05426 loss_mlm=0 loss_jepa=0.05426 grad_norm=0.2594 lr=0.0006251 momentum=0.9975 ms_per_step=20.67
+step=8000 loss=0.05243 loss_mlm=0 loss_jepa=0.05243 grad_norm=0.2299 lr=0.0006001 momentum=0.9976 ms_per_step=20.68 val_jepa_news=0.04609 val_jepa_forum=0.07266 val_jepa_wiki=0.04059 val_jepa_mean=0.05311 erank_enc_sent=8.494 cos_enc_sent=0.2416 erank_enc_tok=9.149 erank_pred=8.939 erank_target=9.181 erank_target_enc_sent=8.404 cos_target_enc_sent=0.2338 eval_seconds=0.8
+step=8500 loss=0.0514 loss_mlm=0 loss_jepa=0.0514 grad_norm=0.2213 lr=0.0005751 momentum=0.9977 ms_per_step=20.69
+step=9000 loss=0.05064 loss_mlm=0 loss_jepa=0.05064 grad_norm=0.2185 lr=0.0005501 momentum=0.9978 ms_per_step=20.67
+step=9500 loss=0.04971 loss_mlm=0 loss_jepa=0.04971 grad_norm=0.1999 lr=0.0005251 momentum=0.9979 ms_per_step=20.67
+step=10000 loss=0.04911 loss_mlm=0 loss_jepa=0.04911 grad_norm=0.1982 lr=0.0005001 momentum=0.998 ms_per_step=20.68 val_jepa_news=0.04164 val_jepa_forum=0.06658 val_jepa_wiki=0.03793 val_jepa_mean=0.04872 erank_enc_sent=8.657 cos_enc_sent=0.2464 erank_enc_tok=9.319 erank_pred=9.171 erank_target=9.459 erank_target_enc_sent=8.634 cos_target_enc_sent=0.24 eval_seconds=0.7
+step=10500 loss=0.04749 loss_mlm=0 loss_jepa=0.04749 grad_norm=0.1901 lr=0.0004751 momentum=0.9981 ms_per_step=20.69
+step=11000 loss=0.04776 loss_mlm=0 loss_jepa=0.04776 grad_norm=0.1857 lr=0.0004501 momentum=0.9982 ms_per_step=20.67
+step=11500 loss=0.0477 loss_mlm=0 loss_jepa=0.0477 grad_norm=0.177 lr=0.0004251 momentum=0.9983 ms_per_step=20.67
+step=12000 loss=0.048 loss_mlm=0 loss_jepa=0.048 grad_norm=0.178 lr=0.0004001 momentum=0.9984 ms_per_step=20.68 val_jepa_news=0.04182 val_jepa_forum=0.06468 val_jepa_wiki=0.0388 val_jepa_mean=0.04843 erank_enc_sent=8.888 cos_enc_sent=0.2472 erank_enc_tok=9.564 erank_pred=9.439 erank_target=9.685 erank_target_enc_sent=8.849 cos_target_enc_sent=0.2458 eval_seconds=0.8
+step=12500 loss=0.04805 loss_mlm=0 loss_jepa=0.04805 grad_norm=0.1687 lr=0.0003751 momentum=0.9985 ms_per_step=20.7
+step=13000 loss=0.04866 loss_mlm=0 loss_jepa=0.04866 grad_norm=0.1693 lr=0.0003501 momentum=0.9986 ms_per_step=20.68
+step=13500 loss=0.04872 loss_mlm=0 loss_jepa=0.04872 grad_norm=0.1634 lr=0.0003251 momentum=0.9987 ms_per_step=20.67
+step=14000 loss=0.04902 loss_mlm=0 loss_jepa=0.04902 grad_norm=0.1591 lr=0.0003001 momentum=0.9988 ms_per_step=20.67 val_jepa_news=0.04213 val_jepa_forum=0.06716 val_jepa_wiki=0.04013 val_jepa_mean=0.04981 erank_enc_sent=9.033 cos_enc_sent=0.2583 erank_enc_tok=9.727 erank_pred=9.603 erank_target=9.83 erank_target_enc_sent=8.981 cos_target_enc_sent=0.2498 eval_seconds=0.7
+step=14500 loss=0.04989 loss_mlm=0 loss_jepa=0.04989 grad_norm=0.167 lr=0.0002751 momentum=0.9989 ms_per_step=20.69
+step=15000 loss=0.04943 loss_mlm=0 loss_jepa=0.04943 grad_norm=0.1515 lr=0.0002501 momentum=0.999 ms_per_step=20.68
+step=15500 loss=0.04993 loss_mlm=0 loss_jepa=0.04993 grad_norm=0.149 lr=0.0002251 momentum=0.9991 ms_per_step=20.67
+step=16000 loss=0.04962 loss_mlm=0 loss_jepa=0.04962 grad_norm=0.1447 lr=0.0002001 momentum=0.9992 ms_per_step=20.67 val_jepa_news=0.04313 val_jepa_forum=0.06795 val_jepa_wiki=0.04043 val_jepa_mean=0.0505 erank_enc_sent=9.013 cos_enc_sent=0.2593 erank_enc_tok=9.75 erank_pred=9.607 erank_target=9.902 erank_target_enc_sent=9.022 cos_target_enc_sent=0.2543 eval_seconds=0.7
+step=16500 loss=0.04973 loss_mlm=0 loss_jepa=0.04973 grad_norm=0.1428 lr=0.0001751 momentum=0.9993 ms_per_step=20.69
+step=17000 loss=0.04906 loss_mlm=0 loss_jepa=0.04906 grad_norm=0.1375 lr=0.0001501 momentum=0.9994 ms_per_step=20.67
+step=17500 loss=0.04922 loss_mlm=0 loss_jepa=0.04922 grad_norm=0.1327 lr=0.0001251 momentum=0.9995 ms_per_step=20.67
+step=18000 loss=0.04892 loss_mlm=0 loss_jepa=0.04892 grad_norm=0.1294 lr=0.0001001 momentum=0.9996 ms_per_step=20.67 val_jepa_news=0.04227 val_jepa_forum=0.06633 val_jepa_wiki=0.04044 val_jepa_mean=0.04968 erank_enc_sent=9.014 cos_enc_sent=0.2656 erank_enc_tok=9.782 erank_pred=9.681 erank_target=9.923 erank_target_enc_sent=9.02 cos_target_enc_sent=0.2583 eval_seconds=0.8

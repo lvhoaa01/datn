@@ -1,0 +1,20 @@
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+
+# Dữ liệu, giấy tờ cá nhân và các thí nghiệm NLP cũ: chỉ lưu trên máy
+data/
+archive/
+docs/admin/
+
+# Trọng số (results/**/<lần chạy>_final.pkl) và tệp trạng thái khi tải kết quả từ Colab: chỉ lưu trên máy
+*.pkl
+*.part
+*.tmp
+*.ok
+*_done
+colab/queue_round*/

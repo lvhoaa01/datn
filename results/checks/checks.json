@@ -1,0 +1,182 @@
+[
+ {
+  "name": "số tham số mlm (encoder, được train)",
+  "ok": true,
+  "detail": "(7450880, 7450880)"
+ },
+ {
+  "name": "số tham số jepa (encoder, được train)",
+  "ok": true,
+  "detail": "(7450880, 7913728)"
+ },
+ {
+  "name": "số tham số hybrid (encoder, được train)",
+  "ok": true,
+  "detail": "(7450880, 7913728)"
+ },
+ {
+  "name": "số tham số predictor",
+  "ok": true,
+  "detail": "462848"
+ },
+ {
+  "name": "target block: liền nhau, không chồng, trong câu",
+  "ok": true,
+  "detail": "min 0, max 127"
+ },
+ {
+  "name": "context = phần bù của target, tăng dần, đúng 96 vị trí",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "mọi vị trí đều có lúc bị chọn làm target",
+  "ok": true,
+  "detail": "tỉ lệ bị che theo vị trí: đầu câu 0.040, giữa 0.276, cuối 0.040"
+ },
+ {
+  "name": "MLM: 19 vị trí khác nhau mỗi hàng",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "MLM: tỉ lệ [MASK] khoảng 0.8, giữ nguyên khoảng 0.1",
+  "ok": true,
+  "detail": "[MASK] 0.800, giữ nguyên 0.101, ngẫu nhiên 0.099"
+ },
+ {
+  "name": "MLM: vị trí không che giữ nguyên, case ở vị trí che về 0",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "EMA khớp ví dụ tay (0.5003)",
+  "ok": true,
+  "detail": "0.500300"
+ },
+ {
+  "name": "momentum 1.0: target đứng yên",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "lịch momentum: 0.996, 0.998, 1.0",
+  "ok": true,
+  "detail": "[0.9959999918937683, 0.9979999661445618, 1.0]"
+ },
+ {
+  "name": "effective rank: đẳng hướng gần 64, đường thẳng bằng 1",
+  "ok": true,
+  "detail": "63.9, 1.000"
+ },
+ {
+  "name": "target encoder không nhận gradient (stop-gradient)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "encoder và predictor có nhận gradient",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "không rò rỉ: đổi token target, vector dự đoán giữ nguyên từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "đổi token target thì vector target đổi (target encoder thấy đủ câu)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "mask token trong một block cho đầu ra khác nhau theo vị trí (q, k gấp 10)",
+  "ok": true,
+  "detail": "khác biệt lớn nhất: lúc khởi tạo 4.4e-05, q và k gấp 10 lần 2.9e-02"
+ },
+ {
+  "name": "predictor đoán từng block độc lập (như I-JEPA)",
+  "ok": true,
+  "detail": "sai khác lớn nhất 2.98e-08"
+ },
+ {
+  "name": "RoPE: dời mọi vị trí thêm 7, đầu ra gần như không đổi",
+  "ok": true,
+  "detail": "sai khác lớn nhất 7.15e-07"
+ },
+ {
+  "name": "cùng khởi tạo encoder ở MLM, JEPA, Hybrid; cùng predictor ở JEPA, Hybrid",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "target encoder lúc đầu là bản sao encoder",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "loss Hybrid = MLM + lam * JEPA",
+  "ok": true,
+  "detail": "10.360069 so với 10.360069"
+ },
+ {
+  "name": "mlm: loss train giảm trong 60 step",
+  "ok": true,
+  "detail": "9.531 xuống 7.534"
+ },
+ {
+  "name": "mlm: đánh giá có đủ số đo",
+  "ok": true,
+  "detail": "{'val_mlm_mean': 7.662, 'erank_enc_sent': 2.958, 'cos_enc_sent': 0.999}"
+ },
+ {
+  "name": "mlm: chạy lại cho kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "mlm: dừng ở step 30 rồi resume, kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa: loss train giảm trong 60 step",
+  "ok": true,
+  "detail": "0.880 xuống 0.300"
+ },
+ {
+  "name": "jepa: đánh giá có đủ số đo",
+  "ok": true,
+  "detail": "{'val_jepa_mean': 0.304, 'erank_pred': 1.025, 'erank_target': 21.362, 'erank_enc_sent': 2.33, 'cos_enc_sent': 1.0}"
+ },
+ {
+  "name": "jepa: chạy lại cho kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa: dừng ở step 30 rồi resume, kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid: loss train giảm trong 60 step",
+  "ok": true,
+  "detail": "10.416 xuống 7.909"
+ },
+ {
+  "name": "hybrid: đánh giá có đủ số đo",
+  "ok": true,
+  "detail": "{'val_mlm_mean': 7.617, 'val_jepa_mean': 0.434, 'erank_pred': 1.33, 'erank_enc_sent': 2.291, 'cos_enc_sent': 0.998}"
+ },
+ {
+  "name": "hybrid: chạy lại cho kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid: dừng ở step 30 rồi resume, kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ }
+]

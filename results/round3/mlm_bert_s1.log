@@ -1,0 +1,45 @@
+/usr/local/lib/python3.13/dist-packages/jax/_src/cloud_tpu_init.py:90: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+dữ liệu: 155,521,621 token train, 0.1 s
+mlm_bert_s1: config mlm, thiết bị tpu, kiểu bfloat16, tham số encoder 7,450,880, tham số được train 7,533,943
+step=500 loss=7.503 loss_mlm=7.503 loss_jepa=0 grad_norm=2.203 lr=0.0002438 momentum=0.9961 ms_per_step=10.66
+step=1000 loss=5.213 loss_mlm=5.213 loss_jepa=0 grad_norm=3.221 lr=0.000475 momentum=0.9962 ms_per_step=10.66
+step=1500 loss=4.322 loss_mlm=4.322 loss_jepa=0 grad_norm=2.691 lr=0.0006938 momentum=0.9963 ms_per_step=10.66
+step=2000 loss=3.952 loss_mlm=3.952 loss_jepa=0 grad_norm=2.475 lr=0.0009001 momentum=0.9964 ms_per_step=10.66 val_mlm_news=3.316 val_mlm_forum=4.461 val_mlm_wiki=3.704 val_mlm_mean=3.827 erank_enc_sent=35.58 cos_enc_sent=0.5644 erank_enc_tok=109.6 eval_seconds=17
+step=2500 loss=3.711 loss_mlm=3.711 loss_jepa=0 grad_norm=2.281 lr=0.0008751 momentum=0.9965 ms_per_step=10.66
+step=3000 loss=3.537 loss_mlm=3.537 loss_jepa=0 grad_norm=2.168 lr=0.0008501 momentum=0.9966 ms_per_step=10.66
+step=3500 loss=3.402 loss_mlm=3.402 loss_jepa=0 grad_norm=2.133 lr=0.0008251 momentum=0.9967 ms_per_step=10.66
+step=4000 loss=3.283 loss_mlm=3.283 loss_jepa=0 grad_norm=2.162 lr=0.0008001 momentum=0.9968 ms_per_step=10.66 val_mlm_news=2.721 val_mlm_forum=3.946 val_mlm_wiki=3.051 val_mlm_mean=3.24 erank_enc_sent=44.31 cos_enc_sent=0.6381 erank_enc_tok=139.8 eval_seconds=0.4
+step=4500 loss=3.19 loss_mlm=3.19 loss_jepa=0 grad_norm=2.172 lr=0.0007751 momentum=0.9969 ms_per_step=10.68
+step=5000 loss=3.113 loss_mlm=3.113 loss_jepa=0 grad_norm=2.137 lr=0.0007501 momentum=0.997 ms_per_step=10.66
+step=5500 loss=3.054 loss_mlm=3.054 loss_jepa=0 grad_norm=2.124 lr=0.000725 momentum=0.9971 ms_per_step=10.66
+step=6000 loss=3.005 loss_mlm=3.005 loss_jepa=0 grad_norm=2.065 lr=0.0007001 momentum=0.9972 ms_per_step=10.66 val_mlm_news=2.485 val_mlm_forum=3.723 val_mlm_wiki=2.774 val_mlm_mean=2.994 erank_enc_sent=46.67 cos_enc_sent=0.7334 erank_enc_tok=152.7 eval_seconds=0.3
+step=6500 loss=2.97 loss_mlm=2.97 loss_jepa=0 grad_norm=2.06 lr=0.0006751 momentum=0.9973 ms_per_step=10.68
+step=7000 loss=2.924 loss_mlm=2.924 loss_jepa=0 grad_norm=2.036 lr=0.0006501 momentum=0.9974 ms_per_step=10.66
+step=7500 loss=2.895 loss_mlm=2.895 loss_jepa=0 grad_norm=2.009 lr=0.0006251 momentum=0.9975 ms_per_step=10.66
+step=8000 loss=2.863 loss_mlm=2.863 loss_jepa=0 grad_norm=2 lr=0.0006001 momentum=0.9976 ms_per_step=10.66 val_mlm_news=2.359 val_mlm_forum=3.604 val_mlm_wiki=2.627 val_mlm_mean=2.863 erank_enc_sent=47.42 cos_enc_sent=0.7887 erank_enc_tok=163.8 eval_seconds=0.3
+step=8500 loss=2.838 loss_mlm=2.838 loss_jepa=0 grad_norm=1.991 lr=0.0005751 momentum=0.9977 ms_per_step=10.68
+step=9000 loss=2.822 loss_mlm=2.822 loss_jepa=0 grad_norm=1.971 lr=0.0005501 momentum=0.9978 ms_per_step=10.66
+step=9500 loss=2.792 loss_mlm=2.792 loss_jepa=0 grad_norm=1.953 lr=0.0005251 momentum=0.9979 ms_per_step=10.66
+step=10000 loss=2.762 loss_mlm=2.762 loss_jepa=0 grad_norm=1.953 lr=0.0005001 momentum=0.998 ms_per_step=10.66 val_mlm_news=2.273 val_mlm_forum=3.505 val_mlm_wiki=2.529 val_mlm_mean=2.769 erank_enc_sent=48.91 cos_enc_sent=0.8068 erank_enc_tok=169.7 eval_seconds=0.3
+step=10500 loss=2.751 loss_mlm=2.751 loss_jepa=0 grad_norm=1.941 lr=0.0004751 momentum=0.9981 ms_per_step=10.68
+step=11000 loss=2.733 loss_mlm=2.733 loss_jepa=0 grad_norm=1.951 lr=0.0004501 momentum=0.9982 ms_per_step=10.66
+step=11500 loss=2.709 loss_mlm=2.709 loss_jepa=0 grad_norm=1.946 lr=0.0004251 momentum=0.9983 ms_per_step=10.66
+step=12000 loss=2.688 loss_mlm=2.688 loss_jepa=0 grad_norm=1.939 lr=0.0004001 momentum=0.9984 ms_per_step=10.66 val_mlm_news=2.2 val_mlm_forum=3.416 val_mlm_wiki=2.466 val_mlm_mean=2.694 erank_enc_sent=49.19 cos_enc_sent=0.8257 erank_enc_tok=174.1 eval_seconds=0.4
+step=12500 loss=2.669 loss_mlm=2.669 loss_jepa=0 grad_norm=1.939 lr=0.0003751 momentum=0.9985 ms_per_step=10.68
+step=13000 loss=2.663 loss_mlm=2.663 loss_jepa=0 grad_norm=1.944 lr=0.0003501 momentum=0.9986 ms_per_step=10.66
+step=13500 loss=2.639 loss_mlm=2.639 loss_jepa=0 grad_norm=1.953 lr=0.0003251 momentum=0.9987 ms_per_step=10.66
+step=14000 loss=2.628 loss_mlm=2.628 loss_jepa=0 grad_norm=1.937 lr=0.0003001 momentum=0.9988 ms_per_step=10.66 val_mlm_news=2.136 val_mlm_forum=3.349 val_mlm_wiki=2.399 val_mlm_mean=2.628 erank_enc_sent=48.66 cos_enc_sent=0.8345 erank_enc_tok=177 eval_seconds=0.4
+step=14500 loss=2.611 loss_mlm=2.611 loss_jepa=0 grad_norm=1.949 lr=0.0002751 momentum=0.9989 ms_per_step=10.68
+step=15000 loss=2.602 loss_mlm=2.602 loss_jepa=0 grad_norm=1.97 lr=0.0002501 momentum=0.999 ms_per_step=10.66
+step=15500 loss=2.583 loss_mlm=2.583 loss_jepa=0 grad_norm=1.964 lr=0.0002251 momentum=0.9991 ms_per_step=10.66
+step=16000 loss=2.573 loss_mlm=2.573 loss_jepa=0 grad_norm=1.967 lr=0.0002001 momentum=0.9992 ms_per_step=10.66 val_mlm_news=2.074 val_mlm_forum=3.295 val_mlm_wiki=2.338 val_mlm_mean=2.569 erank_enc_sent=49.44 cos_enc_sent=0.8444 erank_enc_tok=179.2 eval_seconds=0.4
+step=16500 loss=2.557 loss_mlm=2.557 loss_jepa=0 grad_norm=1.962 lr=0.0001751 momentum=0.9993 ms_per_step=10.68
+step=17000 loss=2.542 loss_mlm=2.542 loss_jepa=0 grad_norm=1.951 lr=0.0001501 momentum=0.9994 ms_per_step=10.66
+step=17500 loss=2.526 loss_mlm=2.526 loss_jepa=0 grad_norm=1.963 lr=0.0001251 momentum=0.9995 ms_per_step=10.66
+step=18000 loss=2.516 loss_mlm=2.516 loss_jepa=0 grad_norm=1.962 lr=0.0001001 momentum=0.9996 ms_per_step=10.66 val_mlm_news=2.038 val_mlm_forum=3.252 val_mlm_wiki=2.291 val_mlm_mean=2.527 erank_enc_sent=48.89 cos_enc_sent=0.8459 erank_enc_tok=180.1 eval_seconds=0.3
+step=18500 loss=2.508 loss_mlm=2.508 loss_jepa=0 grad_norm=1.937 lr=7.505e-05 momentum=0.9997 ms_per_step=10.68
+step=19000 loss=2.496 loss_mlm=2.496 loss_jepa=0 grad_norm=1.947 lr=5.005e-05 momentum=0.9998 ms_per_step=10.66
+step=19500 loss=2.49 loss_mlm=2.49 loss_jepa=0 grad_norm=1.929 lr=2.505e-05 momentum=0.9999 ms_per_step=10.66
+step=20000 loss=2.486 loss_mlm=2.486 loss_jepa=0 grad_norm=1.911 lr=5.001e-08 momentum=1 ms_per_step=10.66 val_mlm_news=2.003 val_mlm_forum=3.224 val_mlm_wiki=2.263 val_mlm_mean=2.497 erank_enc_sent=48.72 cos_enc_sent=0.8484 erank_enc_tok=181 eval_seconds=0.3
+{"run": "mlm_bert_s1", "cfg": {"config": "mlm", "seed": 1, "steps": 20000, "batch": 128, "length": 128, "d": 256, "heads": 4, "layers": 4, "ff": 1024, "lr": 0.001, "wd": 0.01, "warmup": 2000, "clip": 1.0, "b1": 0.9, "b2": 0.98, "eps": 1e-06, "mlm_frac": 0.15, "n_blocks": 4, "block_len": 8, "pred_d": 128, "pred_heads": 4, "pred_layers": 2, "pred_ff": 512, "ema_start": 0.996, "ema_end": 1.0, "lam": 1.0, "eval_every": 2000, "log_every": 500, "val_windows": 1000, "eval_chunk": 250, "rank_tokens": 16384, "target_layers": 1, "target_norm": "layer", "mlm_head": "bert", "sigreg": 0.0}, "params_encoder": 7450880, "params_trained": 7533943, "compile_seconds": 5.7, "ms_per_step_train": 10.66, "tokens_per_second": 1536804, "peak_memory_mb": 683.0, "device": "TPU v5 lite", "jax_version": "0.11.2"}

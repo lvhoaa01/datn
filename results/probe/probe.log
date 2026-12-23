@@ -1,0 +1,20 @@
+/usr/local/lib/python3.13/dist-packages/jax/_src/cloud_tpu_init.py:90: UserWarning: Transparent hugepages are not enabled. TPU runtime startup and shutdown time should be significantly improved on TPU v5e and newer. If not already set, you may need to enable transparent hugepages in your VM image (sudo sh -c "echo always > /sys/kernel/mm/transparent_hugepage/enabled")
+  warnings.warn(
+main_mlm_s0 encoder vsfc: main=0.6794 acc=0.8623 C=0.01 feat=69.1s fit=4.2s
+main_mlm_s0 encoder vinli: main=0.5484 acc=0.5484 C=0.01 feat=132.2s fit=5.2s
+main_mlm_s0 encoder phoner: main=0.7342 acc=0.9369 C=0.01 feat=67.0s fit=17.9s
+main_jepa_s0 encoder vsfc: main=0.6738 acc=0.8124 C=10.0 feat=67.8s fit=3.3s
+main_jepa_s0 encoder vinli: main=0.5052 acc=0.5052 C=10.0 feat=132.2s fit=7.9s
+main_jepa_s0 encoder phoner: main=0.4390 acc=0.8493 C=10.0 feat=65.1s fit=33.2s
+main_jepa_s0 target_encoder vsfc: main=0.6637 acc=0.8143 C=10.0 feat=65.4s fit=3.2s
+main_jepa_s0 target_encoder vinli: main=0.5055 acc=0.5055 C=10.0 feat=127.8s fit=7.9s
+main_jepa_s0 target_encoder phoner: main=0.4348 acc=0.8473 C=10.0 feat=65.0s fit=33.2s
+main_hybrid_s0 encoder vsfc: main=0.7021 acc=0.8730 C=0.01 feat=66.5s fit=0.5s
+main_hybrid_s0 encoder vinli: main=0.5729 acc=0.5729 C=0.01 feat=128.1s fit=1.7s
+main_hybrid_s0 encoder phoner: main=0.7557 acc=0.9459 C=0.1 feat=64.5s fit=14.2s
+main_hybrid_s0 target_encoder vsfc: main=0.7066 acc=0.8730 C=0.01 feat=66.2s fit=0.6s
+main_hybrid_s0 target_encoder vinli: main=0.5706 acc=0.5706 C=0.01 feat=127.8s fit=1.6s
+main_hybrid_s0 target_encoder phoner: main=0.7593 acc=0.9436 C=0.01 feat=64.5s fit=13.9s
+random_init encoder vsfc: main=0.7059 acc=0.8629 C=0.1 feat=66.6s fit=1.2s
+random_init encoder vinli: main=0.4746 acc=0.4746 C=0.01 feat=128.1s fit=3.6s
+random_init encoder phoner: main=0.3446 acc=0.8320 C=10.0 feat=65.4s fit=23.8s

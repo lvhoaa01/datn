@@ -1,0 +1,57 @@
+[
+ {
+  "name": "jepa_sigreg: loss giảm trong 60 step",
+  "ok": true,
+  "detail": "2.275 xuống 1.128"
+ },
+ {
+  "name": "jepa_sigreg: đánh giá có đủ số đo",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa_sigreg: resume ở step 30 cho kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa_sigreg: final.pkl không có target encoder",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec_sigreg: loss giảm trong 60 step",
+  "ok": true,
+  "detail": "1.904 xuống 1.096"
+ },
+ {
+  "name": "data2vec_sigreg: đánh giá có đủ số đo",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec_sigreg: resume ở step 30 cho kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec_sigreg: final.pkl không có target encoder",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa_all3: đánh giá có đủ số đo",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa_all3: resume ở step 30 cho kết quả đúng từng bit",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa_all3: final.pkl có target encoder",
+  "ok": true,
+  "detail": ""
+ }
+]

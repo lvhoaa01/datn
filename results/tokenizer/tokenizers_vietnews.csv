@@ -1,0 +1,7 @@
+tokenizer,vocab_size,input,fertility,fertility_bare,syllable_split_pct,syllable_split_bare_pct,both_single_pct,number_pieces_mean,unk_pct,unk_bare_pct,old_style_pieces_mean,new_style_pieces_mean,embed_params_d768_M
+phobert,64000,word-segmented,0.875,1.283,0.536,34.485,47.403,1.121,0.009,0.114,1.055,3.071,49.152
+bamibert,20481,raw,1.044,1.314,0.998,32.529,66.861,1.535,0.0,0.0,2.0,1.009,15.729
+xlmr,250002,raw,1.153,1.391,5.096,34.244,63.147,1.385,0.0,0.0,1.773,1.133,192.002
+videberta,128000,raw,1.158,1.26,2.855,14.546,84.347,1.615,0.0,0.0,1.242,1.047,98.304
+visobert,15000,raw,1.071,1.098,0.851,4.109,95.457,1.695,0.039,0.033,1.161,1.076,11.52
+ours_bpe32k,32000,raw,1.012,1.262,0.058,29.426,70.555,1.099,0.0,0.0,1.0,1.038,24.576

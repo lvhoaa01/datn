@@ -1,0 +1,127 @@
+[
+ {
+  "name": "mlm : khởi tạo, loss, gradient trùng từng bit với bản trước",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa : khởi tạo, loss, gradient trùng từng bit với bản trước",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa {'target_layers': 2, 'target_norm': 'instance'}: khởi tạo, loss, gradient trùng từng bit với bản trước",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid : khởi tạo, loss, gradient trùng từng bit với bản trước",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec : khởi tạo, loss, gradient trùng từng bit với bản trước",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid_data2vec : khởi tạo, loss, gradient trùng từng bit với bản trước",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "SIGReg khớp cách tính tay bằng numpy",
+  "ok": true,
+  "detail": "1.03149 và 1.03149"
+ },
+ {
+  "name": "thứ tự: phân phối chuẩn thấp hơn hẳn dùng 4 trên 64 chiều, và hơn hẳn collapse hoàn toàn",
+  "ok": true,
+  "detail": "{'chuan': 1.031, 'collapse': 133.085, 'it_chieu': 7.365, 'nua': 19.661}"
+ },
+ {
+  "name": "token trùng nhau trong câu: nhóm theo vị trí không phạt, nhóm cả batch phạt nặng",
+  "ok": true,
+  "detail": "{'position, khác nhau': 1.05, 'position, trùng trong câu': 1.11, 'batch, khác nhau': 0.94, 'batch, trùng trong câu': 35.37}"
+ },
+ {
+  "name": "jepa + SIGReg: tham số khởi tạo như bản gốc, không có target encoder",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "jepa + SIGReg: mỗi vector target có trung bình 0, phương sai 1 theo các chiều",
+  "ok": true,
+  "detail": "(8, 32, 32)"
+ },
+ {
+  "name": "jepa + SIGReg: loss = MLM + (1 - W) L2 + W SIGReg",
+  "ok": true,
+  "detail": "MLM 0.000, L2 1.011, SIGReg 79.302, tổng 4.926"
+ },
+ {
+  "name": "jepa + SIGReg: gradient đi qua target",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid + SIGReg: tham số khởi tạo như bản gốc, không có target encoder",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid + SIGReg: mỗi vector target có trung bình 0, phương sai 1 theo các chiều",
+  "ok": true,
+  "detail": "(8, 32, 32)"
+ },
+ {
+  "name": "hybrid + SIGReg: loss = MLM + (1 - W) L2 + W SIGReg",
+  "ok": true,
+  "detail": "MLM 9.708, L2 1.011, SIGReg 79.302, tổng 14.633"
+ },
+ {
+  "name": "hybrid + SIGReg: gradient đi qua target",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec + SIGReg: tham số khởi tạo như bản gốc, không có target encoder",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "data2vec + SIGReg: mỗi vector target có trung bình 0, phương sai 1 theo các chiều",
+  "ok": true,
+  "detail": "(8, 19, 32)"
+ },
+ {
+  "name": "data2vec + SIGReg: loss = MLM + (1 - W) L2 + W SIGReg",
+  "ok": true,
+  "detail": "MLM 0.000, L2 0.999, SIGReg 42.538, tổng 3.076"
+ },
+ {
+  "name": "data2vec + SIGReg: gradient đi qua target",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid_data2vec + SIGReg: tham số khởi tạo như bản gốc, không có target encoder",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "hybrid_data2vec + SIGReg: mỗi vector target có trung bình 0, phương sai 1 theo các chiều",
+  "ok": true,
+  "detail": "(8, 19, 32)"
+ },
+ {
+  "name": "hybrid_data2vec + SIGReg: loss = MLM + (1 - W) L2 + W SIGReg",
+  "ok": true,
+  "detail": "MLM 9.708, L2 0.999, SIGReg 42.538, tổng 12.783"
+ },
+ {
+  "name": "hybrid_data2vec + SIGReg: gradient đi qua target",
+  "ok": true,
+  "detail": ""
+ }
+]

@@ -1,0 +1,152 @@
+{
+ "n_docs": 92191,
+ "chars_total": 370531444,
+ "domains_pct": {
+  "Arts_and_Entertainment": 7.88,
+  "Sensitive_Subjects": 7.17,
+  "Health": 7.1,
+  "People_and_Society": 6.86,
+  "Sports": 6.63,
+  "News": 6.48,
+  "Food_and_Drink": 5.56,
+  "Business_and_Industrial": 5.15,
+  "Travel_and_Transportation": 4.78,
+  "Jobs_and_Education": 4.62,
+  "Beauty_and_Fitness": 4.34,
+  "Home_and_Garden": 4.03,
+  "Computers_and_Electronics": 3.89,
+  "Law_and_Government": 3.14,
+  "Internet_and_Telecom": 3.04,
+  "Books_and_Literature": 2.9,
+  "Games": 2.76,
+  "Autos_and_Vehicles": 2.72,
+  "Finance": 2.65,
+  "Real_Estate": 2.45,
+  "Pets_and_Animals": 1.66,
+  "Science": 1.56,
+  "Shopping": 1.42,
+  "Hobbies_and_Leisure": 0.79,
+  "Online_Communities": 0.4
+ },
+ "doc_chars_median": 2743,
+ "docs_species_stub_pct": 0.55,
+ "docs_not_nfc_pct": 0.0,
+ "first20k_kinds_pct": {
+  "num": 2.69,
+  "other": 5.48,
+  "punct": 11.41,
+  "vn": 80.42
+ },
+ "first20k_old_style_share_pct": 6.64,
+ "first20k_docs_unaccented_pct": 0.08,
+ "first20k_top_other": [
+  [
+   "camera",
+   11647
+  ],
+  [
+   "m",
+   9444
+  ],
+  [
+   "tp",
+   9149
+  ],
+  [
+   "h",
+   8621
+  ],
+  [
+   "c",
+   7999
+  ],
+  [
+   "vn",
+   6921
+  ],
+  [
+   "game",
+   6243
+  ],
+  [
+   "t",
+   5590
+  ],
+  [
+   "s",
+   5566
+  ],
+  [
+   "usd",
+   5281
+  ],
+  [
+   "b",
+   5086
+  ],
+  [
+   "v",
+   4730
+  ],
+  [
+   "of",
+   4683
+  ],
+  [
+   "hcm",
+   4569
+  ],
+  [
+   "x",
+   4369
+  ],
+  [
+   "email",
+   4348
+  ],
+  [
+   "website",
+   4257
+  ],
+  [
+   "web",
+   4237
+  ],
+  [
+   "g",
+   4042
+  ],
+  [
+   "n",
+   3996
+  ],
+  [
+   "world",
+   3809
+  ],
+  [
+   "video",
+   3706
+  ],
+  [
+   "d",
+   3693
+  ],
+  [
+   "online",
+   3379
+  ],
+  [
+   "k",
+   3338
+  ]
+ ],
+ "bench_sentences": 140949,
+ "docs_sharing_a_bench_sentence": 34,
+ "docs_sharing_by_bench": {
+  "vinli": 18,
+  "phoner": 2,
+  "vispam": 12,
+  "victsd": 2
+ }
+}
