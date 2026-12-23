@@ -22,7 +22,6 @@ Bảng 1. Thư mục của repo.
 | docs/ | kế hoạch, nhật ký; docs/admin/ là giấy tờ | có, trừ docs/admin/ |
 | results/ | log, summary, điểm probe của từng vòng; trọng số `<lần chạy>_final.pkl` | có, trừ trọng số |
 | data/ | dữ liệu pretrain đã token hóa (pretrain_cache), benchmark, VTSNLP, VOZ, Wikipedia, VietNews, dữ liệu probe | không |
-| archive/ | các thí nghiệm NLP đã thử trước đó | không |
 
 Nguồn: cây thư mục của repo ngày 2026-12-23.
 

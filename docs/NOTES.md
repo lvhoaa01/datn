@@ -14,7 +14,7 @@ cho bước chính, ablation số block để sau; viết code JAX, kiểm tra C
 
 Nguồn: jepa.py (docstring đầu file, các hàm mlm_mask, block_mask, total_loss).
 
-Encoder giống pilot giấc ngủ (archive/sleep): 4 khối pre-LN, d 256, 4 head, MLP 1024, GELU chính xác, RoPE, embedding token cộng
+Encoder giống pilot giấc ngủ (thí nghiệm trước đề tài, đã xóa): 4 khối pre-LN, d 256, 4 head, MLP 1024, GELU chính xác, RoPE, embedding token cộng
 embedding case, LayerNorm cuối. Train: AdamW lr 1e-3, betas (0.9, 0.98), eps 1e-6, weight decay 0.01 cho tham số từ 2
 chiều trở lên, cắt chuẩn gradient 1.0, warmup tuyến tính rồi giảm tuyến tính về 0, batch 128, seq len 128. Dữ liệu: 3 miền
 của data/pretrain_cache trộn đều theo từng hàng (mỗi hàng bốc một miền), cùng các batch ở mọi cấu hình.
@@ -314,7 +314,7 @@ vào cả target nên khuyến khích target bỏ phần không đoán được 
 Nguồn: results/probe2, results/probe3 (seed 0), results/probe5. Bản thắng bước 1: JEPA + cả 3 cách (hơn data2vec ở cả 3 seed trên cả hai benchmark).
 Lợi ích của warmup 4000 và trung bình 4 layer ở seed 0 không lặp lại ở seed 1; instance norm thì có.
 MLM 20k đủ 3 seed: Hybrid gốc và Hybrid target trung bình 4 layer đều có PhoNER cao hơn ở cả 3 seed.
-Còn thiếu seed 2: main_jepa (đang chạy lúc 16:43), jepa_warmup4000, jepa_target_avg4, jepa_target_instnorm. Bản sao hàng đợi đã sắp lại: archive/colab_old/queue_round3b.
+Còn thiếu seed 2: main_jepa (đang chạy lúc 16:43), jepa_warmup4000, jepa_target_avg4, jepa_target_instnorm. Hàng đợi đã được sắp lại để các cấu hình chính đủ 3 seed trước.
 
 ## 13. Linear probe trên 5 benchmark thêm (2026-12-22 tối, CPU, val, chỉ encoder)
 

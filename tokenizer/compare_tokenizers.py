@@ -1,6 +1,7 @@
 """So độ cắt vụn của các tokenizer tiếng Việt trên cùng một mẫu bài VietNews, có dấu và đã bỏ dấu.
 
-Tokenizer: PhoBERT (fastBPE trên văn bản đã tách từ), BamiBERT, XLM-R, ViDeBERTa, ViSoBERT, BPE trong âm tiết của ta (seq2seq).
+Tokenizer: PhoBERT (fastBPE trên văn bản đã tách từ), BamiBERT, XLM-R, ViDeBERTa, ViSoBERT, BPE trong âm tiết của ta (seq2seq, chỉ khi có --ours;
+tokenizer này đã bị xóa cùng thí nghiệm seq2seq, kết quả cũ còn trong results/tokenizer/tokenizers_vietnews.csv).
 Chỉ số mỗi tokenizer:
   fertility: số token / số từ cách bởi dấu cách (âm tiết, số, dấu câu) của văn bản gốc.
   syllable_split_pct: % âm tiết chữ Việt bị cắt thành từ 2 mảnh (có ranh giới mảnh nằm trong âm tiết).
@@ -9,7 +10,7 @@ Chỉ số mỗi tokenizer:
   old_style_pieces_mean, new_style_pieces_mean: với các âm tiết dấu kiểu cũ trong mẫu (hoá, thuỷ), số mảnh trung bình
     của chính nó và của dạng kiểu mới tương ứng (hóa, thủy); PhoBERT tính trên cả từ chứa âm tiết đó.
 
-Chạy (tokenizers<1 vì bản 1.0 đổi API): python tokenizer/compare_tokenizers.py --src data/vietnews --hf data/hf --ours archive/nlp_seq2seq/data/tokenizer.json --n-docs 2000 --out results
+Chạy (tokenizers<1 vì bản 1.0 đổi API): python tokenizer/compare_tokenizers.py --src data/vietnews --hf data/hf --n-docs 2000 --out results/tokenizer
 """
 import argparse
 import csv
@@ -84,7 +85,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True)
     ap.add_argument("--hf", required=True)
-    ap.add_argument("--ours", required=True)
+    ap.add_argument("--ours", default=None, help="tokenizer.json của BPE seq2seq; bỏ trống thì không so tokenizer này")
     ap.add_argument("--n-docs", type=int, default=2000)
     ap.add_argument("--out", required=True)
     ap.add_argument("--seed", type=int, default=0)
@@ -157,8 +158,9 @@ def main():
         "xlmr": Tokenizer.from_file(os.path.join(a.hf, "xlmr", "tokenizer.json")),
         "videberta": Tokenizer.from_file(os.path.join(a.hf, "videberta", "tokenizer.json")),
         "visobert": sp,
-        "ours_bpe32k": Tokenizer.from_file(a.ours),
     }
+    if a.ours:
+        toks["ours_bpe32k"] = Tokenizer.from_file(a.ours)
     for name, tk in toks.items():
         if name == "visobert":
             enc = lambda texts: [tk.encode(t, out_type=str) for t in texts]  # noqa: E731
